@@ -1,0 +1,6 @@
+{
+  "name": "FC Home Center Inventory",
+  "description": "Minimalist inventory management, real-time stock and display valuation, automated monthly sales reporting, CSV/PDF exports, and secure snapshot backups for FC Home Center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
